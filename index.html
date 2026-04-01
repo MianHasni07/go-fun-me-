@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GoFundMe Style Navbar</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+
+<header>
+  <nav class="navbar">
+    <div class="logo">Go FUND ME</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">Donate</a></li>
+      <li><a href="#">Fundraise</a></li>
+      <li><a href="#">Giving Funds</a></li>
+
+    
+      <li class="dropdown">
+        <a href="#">About ▾</a>
+        <div class="dropdown-menu">
+          <a href="#">How it works</a>
+          <a href="#">Pricing</a>
+          <a href="#">Help Center</a>
+          <a href="#">Careers</a>
+        </div>
+      </li>
+
+      <li><a href="#">Sign in</a></li>
+      <li><button class="btn">Start a GoFundMe</button></li>
+    </ul>
+
+    
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+
+ <section class="hero"> 
+  <div class="hero-content"> 
+    <h1>All your giving.<br>All in one place.</h1> 
+    <p>Make a bigger impact on the nonprofits you care about.</p> 
+    <button class="hero-btn">Get started</button> 
+  </div>
+ 
+
+  
+  <div class="hero-img">
+    <div class="img-bg"></div>
+    <img src="https://mms.businesswire.com/media/20250630362413/en/2510541/5/organic_GFM_in_feed_1080x1350.jpg?download=1" alt="phone">
+  </div>
+
+</section>
+
+
+    <section class="gf-section">
+
+      
+        <div class="gf-content">
+          <h4>Intentional giving, made easy</h4>
+          <h1>What is a Giving Fund?</h1>
+          <p>
+            A Giving Fund is your personal donor-advised fund (DAF). 
+            Its a simple, powerful way to plan and manage your charitable giving—
+            whether you want to support nonprofits, schools, or crisis relief efforts.
+          </p>
+          <button>Get started</button>
+        </div>
+      
+      
+        <div class="gf-visual">
+          <div class="gf-bg"></div>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs4O3KohfKu68w0usmtKIcAwtByYUOmD6hXQ&s" alt="phone">
+        </div>
+      
+      </section>
+      <section class="work-section">
+
+        <h1 class="work-title">How Giving Funds work</h1>
+      
+        <div class="work-container">
+      
+          
+          <div class="work-card">
+            <img src="https://www.gofundme.com/c/wp-content/uploads/2026/03/GoFundMe_Smart-Coach-Supporters-Opportunities_V1_02.10.26.png?w=1024" alt="">
+            <h3>Save</h3>
+            <p>Budget for your tax-deductible giving and set money aside monthly.</p>
+          </div>
+      
+      
+          <div class="work-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRQ4DQFFdIKjCSvHEMxDGxfPyAvSgIjzMkmA&s" alt="">
+            <h3>Grow</h3>
+            <p>Select a portfolio to grow your money and increase your impact.</p>
+          </div>
+      
+          
+          <div class="work-card">
+            <img src="https://www.shutterstock.com/image-photo/woman-holding-mobile-phone-open-260nw-2746817477.jpg" alt="">
+            <h3>Donate</h3>
+            <p>Donate to your favorite nonprofits and help people in need.</p>
+          </div>
+      
+          
+          <div class="work-card">
+            <img src="https://c8.alamy.com/comp/2XJN1AP/stuttgart-germany-01-12-2023-mobile-phone-with-logo-of-crowdfunding-platform-company-gofundme-on-screen-in-front-of-business-website-focus-on-2XJN1AP.jpg" alt="">
+            <h3>Track</h3>
+            <p>Keep all your donations organized in one place easily.</p>
+          </div>
+      
+        </div>
+      
+      </section>
+      <section class="feature-section">
+
+        <h2 class="feature-title">
+          No more donating on a dozen different websites.<br>
+          No more digging through emails for receipts.
+        </h2>
+      
+        <div class="feature-grid">
+      
+          <div class="feature-box">
+            <div class="icon"></div>
+            <p>Save now.<br>Donate anytime.</p>
+          </div>
+      
+          <div class="feature-box">
+            <div class="icon"></div>
+            <p>Zero fees.<br>No minimum balance.</p>
+          </div>
+      
+          <div class="feature-box">
+            <div class="icon"></div>
+            <p>Invest, set goals,<br>and grow your impact</p>
+          </div>
+      
+          <div class="feature-box">
+            <div class="icon"></div>
+            <p>Make tax<br>season easy</p>
+          </div>
+      
+          <div class="feature-box">
+            <div class="icon"></div>
+            <p>No fee on<br>DAF-to-DAF transfers</p>
+          </div>
+      
+          <div class="feature-box">
+            <div class="icon"></div>
+            <p>Easy recurring<br>contributions</p>
+          </div>
+      
+        </div>
+      
+      </section>
+      <section class="ts-section text-center">
+
+        <h2 class="mb-5">Join a community of nearly 200M people</h2>
+      
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+      
+          <div class="carousel-inner">
+      
+            
+            <div class="carousel-item active">
+              <div class="ts-card mx-auto">
+                <div class="ts-top">
+                  <img src="https://randomuser.me/api/portraits/men/32.jpg">
+                  <h5>Sidney M.</h5>
+                </div>
+                <p>
+                  “When Im ready to donate, Id wean everything off my credit card donations 
+                  and make it a charge that comes through Giving Funds.”
+                </p>
+              </div>
+            </div>
+      
+          
+            <div class="carousel-item">
+              <div class="ts-card mx-auto">
+                <div class="ts-top">
+                  <img src="https://randomuser.me/api/portraits/women/44.jpg">
+                  <h5>Deb R.</h5>
+                </div>
+                <p>
+                  “What I like about Giving Funds is I can donate quickly and easily anytime.
+                  and make it a charge that comes through Giving Funds.”
+                </p>
+              </div>
+            </div>
+      
+            
+            <div class="carousel-item">
+              <div class="ts-card mx-auto">
+                <div class="ts-top">
+                  <img src="https://randomuser.me/api/portraits/men/65.jpg">
+                  <h5>John D.</h5>
+                </div>
+                <p>
+                  “Everything is in one place. It makes giving simple and organized.
+                  and make it a charge that comes through Giving Funds.”
+                </p>
+              </div>
+            </div>
+      
+          </div>
+      
+        
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+          </div>
+      
+        </div>
+      
+      </section>
+      <section class="gf-hero">
+
+        
+        <div class="gf-left">
+          <div class="gf-shape"></div>
+          <img src="https://mms.businesswire.com/media/20250630362413/en/2510541/5/organic_GFM_in_feed_1080x1350.jpg?download=1">
+        </div>
+      
+
+        <div class="gf-right">
+          <h4>Set it. Invest it. Give it away.</h4>
+          <h1>Start your<br>Giving Fund</h1>
+          <button>Get started</button>
+        </div>
+      
+      </section>
+      <section class="faq-section">
+
+        
+        <div class="faq-left">
+          <h1>Frequently asked questions</h1>
+        </div>
+      
+      
+        <div class="faq-right">
+      
+          
+          <div class="faq-item active">
+            <div class="faq-question">
+              <h3>What is a Giving Fund, really?</h3>
+              <span class="arrow">▲</span>
+            </div>
+            <p class="faq-answer">
+              Its your personal charitable wallet. You set aside money now to meet your giving goals.
+            </p>
+          </div>
+      
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>Are Giving Funds free?</h3>
+              <span class="arrow">▼</span>
+            </div>
+            <p class="faq-answer">
+              Yes, there are no platform fees for basic usage.
+            </p>
+          </div>
+      
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>How does it help during tax time?</h3>
+              <span class="arrow">▼</span>
+            </div>
+            <p class="faq-answer">
+              It keeps all your donations organized in one place for easy reporting.
+            </p>
+          </div>
+      
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>Can I trust where my money is held?</h3>
+              <span class="arrow">▼</span>
+            </div>
+            <p class="faq-answer">
+              Yes, funds are securely managed with trusted financial partners.
+            </p>
+          </div>
+      
+        </div>
+      
+      </section>
+    
+<section class="gf-app">
+    <h2>Manage your fund in the GoFundMe app</h2>
+  
+    <div class="app-buttons">
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="app store">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="play store">
+    </div>
+  </section>
+  
+
+  <footer class="gf-footer">
+  
+    <div class="footer-container">
+  
+      <div class="footer-col">
+        <h4>Donate</h4>
+        <a href="#">Categories</a>
+        <a href="#">Crisis relief</a>
+        <a href="#">Social Impact Funds</a>
+        <a href="#">Supporter Space</a>
+      </div>
+  
+      <div class="footer-col">
+        <h4>Fundraise</h4>
+        <a href="#">How to start</a>
+        <a href="#">Fundraising categories</a>
+        <a href="#">Team fundraising</a>
+        <a href="#">Fundraising Blog</a>
+        <a href="#">Charity fundraising</a>
+      </div>
+  
+      <div class="footer-col">
+        <h4>About</h4>
+        <a href="#">How it works</a>
+        <a href="#">Giving Guarantee</a>
+        <a href="#">Supported countries</a>
+        <a href="#">Pricing</a>
+        <a href="#">Help Center</a>
+      </div>
+  
+      <div class="footer-col">
+        <h4>More</h4>
+        <a href="#">Newsroom</a>
+        <a href="#">Careers</a>
+        <a href="#">GoFundMe.org</a>
+        <a href="#">Partnerships</a>
+      </div>
+  
+    </div>
+      <p>&copy; 2026 Created by DevHasan.All rights reserved.</p>
+  </footer>
+    
+  
+
+
+</body>
+</html>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+
+</script>
+
+</body>
+</html>
